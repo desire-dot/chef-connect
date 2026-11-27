@@ -1,0 +1,26 @@
+
+/* CHEF DASHBOARD ONLY */
+
+.dashboard-layout {
+    min-height: 80vh;
+}
+
+.dashboard-sidebar {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 25px;
+}
+
+.dashboard-content {
+    min-width: 0;
+}
+
+.dashboard-bookings {
+    overflow-x: auto;
+}
+
+.dashboard-profile-preview {
+    background: var(--primary-light);
+    padding: 25px;
+    border-radius: var(--radius-lg);
+}

@@ -1,0 +1,35 @@
+
+/* CHEF DIRECTORY ONLY */
+
+/* Filter sidebar */
+.chef-filter-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+.chef-filter-sidebar h4 {
+    margin-bottom: 25px;
+}
+
+/* Results heading */
+.chef-results-heading {
+    margin-bottom: 30px;
+}
+
+/* Chef results */
+.chef-results .chef-card-image {
+    height: 260px;
+}
+
+/* Result count */
+.chef-result-count {
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+/* Responsive filters */
+@media (max-width: 991px) {
+    .chef-filter-sidebar {
+        position: static;
+    }
+}

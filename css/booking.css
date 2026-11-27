@@ -1,0 +1,23 @@
+
+/* BOOKING PAGE ONLY */
+
+.booking-page {
+    background: var(--background);
+}
+
+.booking-form-section {
+    max-width: 900px;
+    margin: auto;
+}
+
+.booking-summary {
+    background: var(--primary-light);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+}
+
+.booking-step-title {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}

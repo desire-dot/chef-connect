@@ -1,0 +1,38 @@
+
+/* CHEF PROFILE ONLY */
+
+/* Chef profile header */
+.chef-profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Profile booking sidebar */
+.booking-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+/* Profile gallery */
+.chef-portfolio img {
+    transition: var(--transition);
+}
+
+.chef-portfolio img:hover {
+    transform: scale(1.02);
+}
+
+/* Profile rating section */
+.chef-review-summary {
+    background: var(--primary-light);
+    border-radius: var(--radius-lg);
+    padding: 25px;
+}
+
+/* Responsive profile */
+@media (max-width: 991px) {
+    .booking-sidebar {
+        position: static;
+    }
+}

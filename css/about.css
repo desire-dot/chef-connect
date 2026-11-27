@@ -1,0 +1,24 @@
+
+/* ABOUT PAGE ONLY */
+
+.about-story {
+    max-width: 650px;
+}
+
+.about-image {
+    height: 450px;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+}
+
+.about-value-card {
+    text-align: center;
+}
+
+.about-value-card h4 {
+    margin-bottom: 15px;
+}
+
+.about-mission {
+    background: var(--primary-light);
+}

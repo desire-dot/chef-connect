@@ -1,0 +1,18 @@
+
+/* REGISTRATION PAGE ONLY */
+
+.register-card {
+    max-width: 800px;
+    margin: auto;
+}
+
+.register-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.register-role-section {
+    background: var(--primary-light);
+    padding: 20px;
+    border-radius: var(--radius-md);
+}

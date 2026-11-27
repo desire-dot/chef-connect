@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Chef | ChefConnect</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+     <link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">ChefConnect</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="chefs.html">Find Chefs</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Book Your Chef</h1>
+        <p>Tell us about your culinary experience.</p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <div class="form-card">
+                    <h3>Booking Details</h3>
+                    <p class="text-muted-custom mb-4">
+                        Fill in the details below to request your chef.
+                    </p>
+
+                    <form action="#" method="post">
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Your name" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" placeholder="you@example.com" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="+256..." required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Chef</label>
+                                <select class="form-select">
+                                    <option>Select a chef</option>
+                                    <option>Chef Sarah</option>
+                                    <option>Chef David</option>
+                                    <option>Chef Michael</option>
+                                    <option>Chef Anita</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Event Type</label>
+                                <select class="form-select" required>
+                                    <option>Select event</option>
+                                    <option>Private Dinner</option>
+                                    <option>Birthday</option>
+                                    <option>Wedding</option>
+                                    <option>Corporate Event</option>
+                                    <option>Meal Preparation</option>
+                                    <option>Cooking Lessons</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Number of Guests</label>
+                                <input type="number" class="form-control" min="1" placeholder="Number of guests" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Booking Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Booking Time</label>
+                                <input type="time" class="form-control" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Event Location</label>
+                                <input type="text" class="form-control" placeholder="Address or area" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Cuisine Preference</label>
+                                <select class="form-select">
+                                    <option>Select cuisine</option>
+                                    <option>African</option>
+                                    <option>Italian</option>
+                                    <option>French</option>
+                                    <option>Indian</option>
+                                    <option>Asian</option>
+                                    <option>Mixed</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Estimated Budget (UGX)</label>
+                                <input type="number" class="form-control" placeholder="Your budget">
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Dietary Requirements</label>
+                                <textarea class="form-control" rows="3" placeholder="Allergies, vegetarian options, etc."></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Additional Details</label>
+                                <textarea class="form-control" rows="4" placeholder="Tell the chef more about your event"></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary-custom w-100">
+                                    Submit Booking Request
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <h3>ChefConnect</h3>
+        <p>Making great dining experiences easier to book.</p>
+        <hr>
+        <p class="text-center mb-0">© 2026 ChefConnect.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
